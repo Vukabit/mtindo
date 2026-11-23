@@ -2,24 +2,24 @@
 paper: "meaning"
 title: "Meaning and stability"
 status: "measured"
-generated: "2026-11-05T05:38:48.263Z"
-commit: "e417cb4-dirty.1c94c8a9"
+generated: "2026-11-23T01:49:51.264Z"
+commit: "a684663-dirty.144f6834"
 command: "cargo xtask compare"
 sources:
   - records/policy/exceptions.txt
   - records/results/compatibility.txt
 toolchain:
-  reference_formatter: "1.10.0-stable (58cf8f9c35 2026-10-13)"
+  reference_formatter: "1.11.0-stable (0ef1bc3860 2026-11-09)"
 corpus_fingerprint: "sha256:0d26c0baa5577082"
 seed: "FNV-1a of each file's text (scrambled set only)"
 metrics:
-  meaning.exceptions.tests: 8
+  meaning.exceptions.tests: 12
   meaning.exceptions.tests-with-settings: 11
   meaning.exceptions.corpus: 1
   meaning.exceptions.corpus-unformatted: 1
-  meaning.exceptions.total: 21
+  meaning.exceptions.total: 25
   meaning.exceptions.unmodelled: 5
-  meaning.exceptions.other: 16
+  meaning.exceptions.other: 20
 ---
 
 # Meaning and stability
@@ -29,8 +29,8 @@ metrics:
 <!-- generated: abstract -->
 Every output of mto that `cargo xtask compare` scores must keep the input's
 meaning and must not change when formatted again, or the run fails. The same
-meaning check, run on the standard formatter's own outputs, flags 21 files, each
-listed with its reason: 5 are rewrites the check does not model yet, and 16 are
+meaning check, run on the standard formatter's own outputs, flags 25 files, each
+listed with its reason: 5 are rewrites the check does not model yet, and 20 are
 the formatter changing meaning, writing invalid code, or test inputs that differ
 from their expected files beyond formatting.
 <!-- end generated -->
@@ -90,7 +90,7 @@ Exceptions listed for the standard formatter's output, by set:
 <!-- generated: results -->
 | set | listed | not modelled | other |
 |---|---:|---:|---:|
-| tests | 8 | 0 | 8 |
+| tests | 12 | 0 | 12 |
 | tests-with-settings | 11 | 5 | 6 |
 | corpus | 1 | 0 | 1 |
 | corpus-scrambled | 1 | 0 | 1 |
@@ -100,12 +100,19 @@ The reasons given, with how many files give each:
 - a static in an extern block loses its initializer (`= "string"`): the
   formatter's issue 6267 (2)
 - an attributed match arm body wrapped in a block: equivalent, not modelled (2)
+- auto-recorded, to triage: the expected file fails the meaning check where
+  mto's output passes (2)
 - the formatter drops a `for` without a binder list (invalid input) (2)
 - `cfg_select!` arm bodies unwrapped: macro-specific, not modelled (1)
 - `imports_granularity = "One"` with renames: not modelled (1)
 - `trailing_semicolon` adds `;` after a macro call ending a loop body (1)
 - a `;` added after the last arm of a `macro_rules!` inside a macro: equivalent,
   not modelled (1)
+- auto-recorded, to triage (a bug of the formatter's, or a rewrite the check
+  lacks): comment-lost: 2 comment(s) lost: `comment`, `comment` (1)
+- auto-recorded, to triage (a bug of the formatter's, or a rewrite the check
+  lacks): meaning-changed: the tokens differ: input line 2: `|| 1.. .field;`,
+  output line 2: `(|| 1..).field;` (1)
 - the expected `(|| ..).method()` puts parentheses around a closure, which
   changes what the closure covers (1)
 - the expected file differs from its input beyond formatting (1)
@@ -134,7 +141,8 @@ repeated.
 <!-- generated: history -->
 | date | commit | listed | not modelled | other |
 |---|---|---:|---:|---:|
-| current |  | 21 | 5 | 16 |
+| current |  | 25 | 5 | 20 |
+| 2026-10-31 | c1b3b8d | 21 | 5 | 16 |
 | 2026-10-31 | ae7586b | 25 | 5 | 20 |
 | 2026-10-31 | 2315258 | 30 | 10 | 20 |
 | 2026-10-30 | 394bd5e | 31 | 10 | 21 |

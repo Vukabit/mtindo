@@ -2,8 +2,8 @@
 paper: "fuzzing"
 title: "Fuzzing"
 status: "measured"
-generated: "2026-11-08T16:24:02.134Z"
-commit: "2dffe7a-dirty.cc6f7305"
+generated: "2026-11-23T01:40:47.888Z"
+commit: "a684663-dirty.d6cd44e2"
 command: "cargo xtask fuzz run TARGET"
 sources:
   - fuzz/fuzz_targets/
@@ -134,12 +134,12 @@ status:
 
 | kind | open | flaky | fixed | wont-fix |
 |---|---:|---:|---:|---:|
-| `fuzz-crash` | 2 | 0 | 39 | 3 |
+| `fuzz-crash` | 0 | 0 | 39 | 5 |
 | `fuzz-oom` | 0 | 0 | 2 | 0 |
 | `fuzz-timeout` | 0 | 0 | 0 | 0 |
 | `fuzz-slow` | 0 | 0 | 48 | 2 |
 | `fuzz-leak` | 0 | 0 | 0 | 0 |
-| `mismatch` | 61 | 0 | 38 | 32 |
+| `mismatch` | 114 | 0 | 23 | 32 |
 <!-- end generated -->
 
 <!-- generated: runs -->
@@ -159,8 +159,8 @@ sanitizer), and the share of src/ lines its corpus reaches.
 | `verify` | 311 | 477 | 19.63 |
 
 Also: every corpus together reaches 63.65% of the lines of src/ (2026-10-12); in
-the last differential run, mto and the standard formatter agreed on 79.49% of
-inputs (2026-11-05).
+the last differential run, mto and the standard formatter agreed on 90.33% of
+inputs (2026-11-08).
 <!-- end generated -->
 
 ## 4 Threats to validity

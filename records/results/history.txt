@@ -1161,3 +1161,35 @@ limit perf.growth.nesting.exponent 1.415 0.2 lower
 limit perf.growth.line.exponent 0.9650 0.2 lower
 limit perf.growth.chain.exponent 0.9640 0.2 lower
 limit perf.growth.match.exponent 1.002 0.2 lower
+== 2026-11-23 a684663 records/results/compatibility.txt
+reference rustfmt 1.11.0-stable (0ef1bc3860 2026-11-09)
+set tests files 459 475 lines 11661 11759 skipped 0
+set tests-with-settings files 464 582 lines 21243 22849 skipped 0
+set corpus files 9357 9361 lines 2653084 2653195 skipped 6
+set corpus-unformatted files 9271 9348 lines 2774679 2776494 skipped 17
+== 2026-11-23 a684663 records/policy/exceptions.txt
+tests/5131_one.rs [tests-with-settings]  `imports_granularity = "One"` with renames: not modelled
+tests/attrib.rs [tests-with-settings]  an attributed match arm body wrapped in a block: equivalent, not modelled
+tests/cfg_select.rs [tests-with-settings]  `cfg_select!` arm bodies unwrapped: macro-specific, not modelled
+tests/configs/disable_all_formatting/true.rs [tests-with-settings]  the expected file differs from its input beyond formatting
+tests/configs/match_arm_indent/nested.rs [tests-with-settings]  an attributed match arm body wrapped in a block: equivalent, not modelled
+tests/const-block-items.rs [tests]  the formatter drops `pub` from a const block
+tests/imports/imports.rs [tests-with-settings]  the formatter drops `use self` (invalid input)
+tests/issue-4689/one.rs [tests-with-settings]  the formatter drops a `for` without a binder list (invalid input)
+tests/issue-4689/two.rs [tests-with-settings]  the formatter drops a `for` without a binder list (invalid input)
+tests/issue-4808.rs [tests]  the formatter adds parentheses that change what a closure covers
+tests/issue_5027.rs [tests-with-settings]  the formatter drops `pub` from an impl item
+tests/issue_5730.rs [tests]  the formatter removes a `;` from a macro transcriber, which changes its expansion
+tests/macros.rs [tests-with-settings]  a `;` added after the last arm of a `macro_rules!` inside a macro: equivalent, not modelled
+tests/trailing-semicolon/loop-bodies.rs [tests-with-settings]  `trailing_semicolon` adds `;` after a macro call ending a loop body
+tests/issue-6985.rs [tests]  auto-recorded, to triage (a bug of the formatter's, or a rewrite the check lacks): comment-lost: 2 comment(s) lost: `comment`, `comment`
+tests/issue-7011.rs [tests]  auto-recorded, to triage (a bug of the formatter's, or a rewrite the check lacks): meaning-changed: the tokens differ: input line 2: `|| 1.. .field;`, output line 2: `(|| 1..).field;`
+excused tests/issue-4808.rs [tests]  the expected `(|| ..).method()` puts parentheses around a closure, which changes what the closure covers
+excused tests/issue_5730.rs [tests]  the expected file drops a `;` from a `macro_rules!` transcriber, which changes its expansion
+excused tests/struct_field_doc_comment.rs [tests]  the expected file writes two spaces after a tuple field's visibility (`pub  u64`) after a comment
+excused tests/issue_6558.rs [tests]  the expected file drops `use self;` (invalid input), which changes the tokens; mto keeps it
+excused tests/const-block-items.rs [tests]  the expected file drops `pub` from a const block item, which changes the tokens
+wasm-bindgen/crates/macro/pass-tests/static-attrs.rs [corpus]  a static in an extern block loses its initializer (`= "string"`): the formatter's issue 6267
+wasm-bindgen/crates/macro/pass-tests/static-attrs.rs [corpus-unformatted]  a static in an extern block loses its initializer (`= "string"`): the formatter's issue 6267
+excused tests/issue-6985.rs [tests]  auto-recorded, to triage: the expected file fails the meaning check where mto's output passes
+excused tests/issue-7011.rs [tests]  auto-recorded, to triage: the expected file fails the meaning check where mto's output passes

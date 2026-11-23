@@ -3,11 +3,11 @@ title: mto.toml settings
 generated_by: cargo xtask docs
 standard_formatter:
   stable:
-    version: "1.10.0"
-    released: "2026-10-15"
+    version: "1.11.0"
+    released: "2026-11-12"
   nightly:
     version: "1.12.0-nightly"
-    released: "2026-11-08"
+    released: "2026-11-23"
 keys:
   total: 30
 in_mto:

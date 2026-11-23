@@ -32,12 +32,12 @@ on the machine it names).
 <!-- generated: scoreboard -->
 | measure | now |
 |---|---|
-| test pairs, default settings | 455 of 460 files (98.9%) |
-| test pairs with settings | 446 of 559 files (79.8%) |
+| test pairs, default settings | 459 of 475 files (96.6%) |
+| test pairs with settings | 464 of 582 files (79.7%) |
 | corpus as fetched, lines | 100.00% |
-| corpus scrambled, lines | 99.94% |
+| corpus scrambled, lines | 99.93% |
 | options honored | 47 of 90; 27 in part, 11 missing, 5 not planned |
-| standard outputs changing meaning | 21 listed |
+| standard outputs changing meaning | 25 listed |
 | answer-key disagreements | 25, 0 to triage |
 | fuzz targets, kept inputs | 8, 203 |
 | speed over stable, at least | 16.52x (macos aarch64, 10 cores) |
@@ -51,8 +51,8 @@ The headline figure of each paper:
 <!-- generated: index -->
 | paper | headline |
 |---|---|
-| [compatibility](compatibility.md) | 99.94% of scrambled-corpus lines match |
-| [meaning](meaning.md) | 21 exceptions listed, 5 not modelled yet |
+| [compatibility](compatibility.md) | 99.93% of scrambled-corpus lines match |
+| [meaning](meaning.md) | 25 exceptions listed, 5 not modelled yet |
 | [fuzzing](fuzzing.md) | 8 targets, 203 kept regression inputs |
 | [performance](performance.md) | 8.916 MB/s formatting on one thread |
 | [scrambled-pairs](scrambled-pairs.md) | no data recorded yet |

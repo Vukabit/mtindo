@@ -835,7 +835,7 @@ it, as the standard formatter does.
 
 ### Formatting settings
 These go in `rustfmt.toml`, `.rustfmt.toml`, `mto.toml` or `.mto.toml`, as the
-standard formatter 1.10.0 documents them. mto reads and checks them all, on
+standard formatter 1.11.0 documents them. mto reads and checks them all, on
 every channel, so an existing `rustfmt.toml` works unchanged; the standard
 formatter's own stability is noted for reference. `mto config options` shows how
 far mto honors each.
@@ -1394,7 +1394,7 @@ Require a specific version of the formatter. If you want to make sure that the
 specific version of the formatter is used in your CI, use this option.
 
 *   Type: a string.
-*   Default: `"1.10.0"`.
+*   Default: `"1.11.0"`.
 *   In the standard formatter: unstable, nightly only.
 
 #### `short_array_element_width_threshold`

@@ -6,8 +6,8 @@
 
 source  local          rustfmt 1.10.0-stable (58cf8f9c35 2026-10-13), installed binary
 source  local-nightly  rustfmt 1.11.0-nightly (2822155926 2026-10-04), installed binary
-source  stable         rustfmt 1.10.0, rust-lang/rust 58cf8f9c35b355199727627d07ae34a4e2846d67, released 2026-10-15
-source  nightly        rustfmt 1.12.0-nightly, rust-lang/rust f5cedb83a788ea9581097abc36a2a8503a7f541c, released 2026-11-08
+source  stable         rustfmt 1.11.0, rust-lang/rust 0ef1bc386059596dada8fb65b50425aab2ea637a, released 2026-11-12
+source  nightly        rustfmt 1.12.0-nightly, rust-lang/rust 137d1d49458b73b7b85d2c1599d8730886d65e47, released 2026-11-23
 
 option  array_width                                      in=all stable=all
 option  attr_fn_like_width                               in=all stable=all

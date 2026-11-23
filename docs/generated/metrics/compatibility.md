@@ -2,44 +2,44 @@
 paper: "compatibility"
 title: "Compatibility with the standard formatter"
 status: "measured"
-generated: "2026-11-06T00:16:02.584Z"
-commit: "c0dc094-dirty.2cb6bdad"
+generated: "2026-11-23T01:49:51.264Z"
+commit: "a684663-dirty.144f6834"
 command: "cargo xtask compare -- --update"
 sources:
   - records/results/compatibility.txt
   - records/pins/corpus.txt
 toolchain:
-  reference_formatter: "1.10.0-stable (58cf8f9c35 2026-10-13)"
+  reference_formatter: "1.11.0-stable (0ef1bc3860 2026-11-09)"
 corpus_fingerprint: "sha256:0d26c0baa5577082"
 seed: "FNV-1a of each file's text (scrambled set only)"
 metrics:
-  compat.tests.files: 98.91
-  compat.tests.files_matched: 455
-  compat.tests.files_scored: 460
-  compat.tests.lines: 99.88
-  compat.tests.lines_matched: 11192
-  compat.tests.lines_total: 11205
+  compat.tests.files: 96.63
+  compat.tests.files_matched: 459
+  compat.tests.files_scored: 475
+  compat.tests.lines: 99.17
+  compat.tests.lines_matched: 11661
+  compat.tests.lines_total: 11759
   compat.tests.skipped: 0
-  compat.tests-with-settings.files: 79.79
-  compat.tests-with-settings.files_matched: 446
-  compat.tests-with-settings.files_scored: 559
-  compat.tests-with-settings.lines: 93.06
-  compat.tests-with-settings.lines_matched: 20524
-  compat.tests-with-settings.lines_total: 22055
+  compat.tests-with-settings.files: 79.73
+  compat.tests-with-settings.files_matched: 464
+  compat.tests-with-settings.files_scored: 582
+  compat.tests-with-settings.lines: 92.97
+  compat.tests-with-settings.lines_matched: 21243
+  compat.tests-with-settings.lines_total: 22849
   compat.tests-with-settings.skipped: 0
-  compat.corpus.files: 99.97
-  compat.corpus.files_matched: 9358
+  compat.corpus.files: 99.96
+  compat.corpus.files_matched: 9357
   compat.corpus.files_scored: 9361
   compat.corpus.lines: 100.00
-  compat.corpus.lines_matched: 2653089
-  compat.corpus.lines_total: 2653185
+  compat.corpus.lines_matched: 2653084
+  compat.corpus.lines_total: 2653195
   compat.corpus.skipped: 6
-  compat.corpus-unformatted.files: 99.22
-  compat.corpus-unformatted.files_matched: 9275
+  compat.corpus-unformatted.files: 99.18
+  compat.corpus-unformatted.files_matched: 9271
   compat.corpus-unformatted.files_scored: 9348
-  compat.corpus-unformatted.lines: 99.94
-  compat.corpus-unformatted.lines_matched: 2774753
-  compat.corpus-unformatted.lines_total: 2776485
+  compat.corpus-unformatted.lines: 99.93
+  compat.corpus-unformatted.lines_matched: 2774679
+  compat.corpus-unformatted.lines_total: 2776494
   compat.corpus-unformatted.skipped: 17
   compat.corpus.repositories: 44
 ---
@@ -49,10 +49,10 @@ metrics:
 ## Abstract
 
 <!-- generated: abstract -->
-Against the standard formatter 1.10.0-stable (58cf8f9c35 2026-10-13), mto's
-output equals the expected output for 455 of 460 test files (98.91%) and for
-9358 of 9361 corpus files (99.97%). On whitespace-scrambled corpus files it
-matches 9275 of 9348 files (99.22%) and keeps 99.94% of the expected lines.
+Against the standard formatter 1.11.0-stable (0ef1bc3860 2026-11-09), mto's
+output equals the expected output for 459 of 475 test files (96.63%) and for
+9357 of 9361 corpus files (99.96%). On whitespace-scrambled corpus files it
+matches 9271 of 9348 files (99.18%) and keeps 99.93% of the expected lines.
 <!-- end generated -->
 
 ## 1 Question
@@ -121,10 +121,10 @@ The record as it stands (shares in percent):
 <!-- generated: results -->
 | set | files matching | % | lines matching | % | skipped |
 |---|---:|---:|---:|---:|---:|
-| tests | 455 of 460 | 98.91 | 11192 of 11205 | 99.88 | 0 |
-| tests-with-settings | 446 of 559 | 79.79 | 20524 of 22055 | 93.06 | 0 |
-| corpus | 9358 of 9361 | 99.97 | 2653089 of 2653185 | 100.00 | 6 |
-| corpus-scrambled | 9275 of 9348 | 99.22 | 2774753 of 2776485 | 99.94 | 17 |
+| tests | 459 of 475 | 96.63 | 11661 of 11759 | 99.17 | 0 |
+| tests-with-settings | 464 of 582 | 79.73 | 21243 of 22849 | 92.97 | 0 |
+| corpus | 9357 of 9361 | 99.96 | 2653084 of 2653195 | 100.00 | 6 |
+| corpus-scrambled | 9271 of 9348 | 99.18 | 2774679 of 2776494 | 99.93 | 17 |
 <!-- end generated -->
 
 ### History
@@ -137,7 +137,8 @@ repeated.
 <!-- generated: history -->
 | date | commit | tests | with settings | corpus | scrambled | scrambled files |
 |---|---|---:|---:|---:|---:|---:|
-| current |  | 99.88 | 93.06 | 100.00 | 99.94 | 99.22 |
+| current |  | 99.17 | 92.97 | 100.00 | 99.93 | 99.18 |
+| 2026-11-06 | c0dc094 | 99.88 | 93.06 | 100.00 | 99.94 | 99.22 |
 | 2026-11-05 | 2c9aa3c | 99.88 | 93.03 | 100.00 | 99.94 | 99.22 |
 | 2026-11-05 | e417cb4 | 99.88 | 92.72 | 100.00 | 99.93 | 99.13 |
 | 2026-11-04 | 6968844 | 99.88 | 92.70 | 100.00 | 99.93 | 99.13 |
@@ -229,15 +230,15 @@ does not check this part, and it may describe a newer run than the record.
 
 <!-- generated: last-run -->
 From the last `cargo xtask compare` run recorded on the machine that generated
-this page (2026-11-06), which need not be the run the record above was made
+this page (2026-11-23), which need not be the run the record above was made
 from. Scored files by the share of their expected lines mto's output keeps:
 
 | set | every line | 99% or more | 90% to 99% | under 90% |
 |---|---:|---:|---:|---:|
-| tests | 456 | 0 | 1 | 3 |
-| tests-with-settings | 448 | 1 | 30 | 80 |
-| corpus | 9358 | 0 | 1 | 2 |
-| corpus-scrambled | 9275 | 29 | 30 | 14 |
+| tests | 460 | 0 | 6 | 9 |
+| tests-with-settings | 466 | 1 | 32 | 83 |
+| corpus | 9357 | 0 | 2 | 2 |
+| corpus-scrambled | 9271 | 29 | 31 | 17 |
 
 The syntax at the first line where a mismatching file differs, the ten most
 common over every set:
@@ -245,15 +246,15 @@ common over every set:
 | syntax kind | files |
 |---|---:|
 | `LetStmt` | 26 |
-| `BlockExpr` | 14 |
-| `TokenTree` | 14 |
+| `TokenTree` | 21 |
 | `Fn` | 13 |
+| `BlockExpr` | 11 |
 | `Use` | 11 |
+| `MacroRules` | 10 |
 | `MethodCallExpr` | 10 |
-| `MacroRules` | 9 |
+| `SourceFile` | 9 |
 | `MatchArm` | 8 |
-| `Visibility` | 7 |
-| `SourceFile` | 6 |
+| `CallExpr` | 7 |
 <!-- end generated -->
 
 ## 4 Threats to validity

@@ -121,6 +121,7 @@ jobs:
       - name: Tools
         run: |
           rustup toolchain install
+          sudo apt-get update --quiet
           sudo apt-get install --yes --no-install-recommends valgrind
       # Dependencies and build output kept between runs, keyed by the lock file and toolchain.
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3

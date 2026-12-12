@@ -240,7 +240,12 @@ fn state(tool: &Tool, host: &str) -> State {
       }
     }
     ToolKind::Cargo | ToolKind::System | ToolKind::Path => {
-      let Some(found) = output(&tool.bin, &["--version"]).and_then(|t| version_in(&t)) else {
+      // A cargo subcommand may answer only as one: `cargo-mutants mutants --version`.
+      let as_subcommand = tool.bin.strip_prefix("cargo-");
+      let Some(found) = output(&tool.bin, &["--version"])
+        .or_else(|| as_subcommand.and_then(|sub| output(&tool.bin, &[sub, "--version"])))
+        .and_then(|t| version_in(&t))
+      else {
         return State::Missing;
       };
       let ready = match tool.kind {

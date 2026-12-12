@@ -2,14 +2,14 @@
 paper: "compatibility"
 title: "Compatibility with the standard formatter"
 status: "measured"
-generated: "2026-11-23T01:49:51.264Z"
-commit: "a684663-dirty.144f6834"
+generated: "2026-12-12T02:19:59.172Z"
+commit: "f387107-dirty.fb25c958"
 command: "cargo xtask compare -- --update"
 sources:
   - records/results/compatibility.txt
   - records/pins/corpus.txt
 toolchain:
-  reference_formatter: "1.11.0-stable (0ef1bc3860 2026-11-09)"
+  reference_formatter: "1.11.0-stable (20ddd01716 2026-11-25)"
 corpus_fingerprint: "sha256:0d26c0baa5577082"
 seed: "FNV-1a of each file's text (scrambled set only)"
 metrics:
@@ -49,7 +49,7 @@ metrics:
 ## Abstract
 
 <!-- generated: abstract -->
-Against the standard formatter 1.11.0-stable (0ef1bc3860 2026-11-09), mto's
+Against the standard formatter 1.11.0-stable (20ddd01716 2026-11-25), mto's
 output equals the expected output for 459 of 475 test files (96.63%) and for
 9357 of 9361 corpus files (99.96%). On whitespace-scrambled corpus files it
 matches 9271 of 9348 files (99.18%) and keeps 99.93% of the expected lines.
@@ -138,6 +138,7 @@ repeated.
 | date | commit | tests | with settings | corpus | scrambled | scrambled files |
 |---|---|---:|---:|---:|---:|---:|
 | current |  | 99.17 | 92.97 | 100.00 | 99.93 | 99.18 |
+| 2026-11-23 | a684663 | 99.17 | 92.97 | 100.00 | 99.93 | 99.18 |
 | 2026-11-06 | c0dc094 | 99.88 | 93.06 | 100.00 | 99.94 | 99.22 |
 | 2026-11-05 | 2c9aa3c | 99.88 | 93.03 | 100.00 | 99.94 | 99.22 |
 | 2026-11-05 | e417cb4 | 99.88 | 92.72 | 100.00 | 99.93 | 99.13 |
@@ -230,7 +231,7 @@ does not check this part, and it may describe a newer run than the record.
 
 <!-- generated: last-run -->
 From the last `cargo xtask compare` run recorded on the machine that generated
-this page (2026-11-23), which need not be the run the record above was made
+this page (2026-12-12), which need not be the run the record above was made
 from. Scored files by the share of their expected lines mto's output keeps:
 
 | set | every line | 99% or more | 90% to 99% | under 90% |

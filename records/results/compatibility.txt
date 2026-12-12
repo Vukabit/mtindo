@@ -2,7 +2,7 @@
 # formatter exactly, per input set (`cargo xtask compare`), and the inputs it refuses
 # (skipped). Matches may only go up, skipped only down; `cargo xtask compare -- --update`
 # records new numbers.
-reference rustfmt 1.11.0-stable (0ef1bc3860 2026-11-09)
+reference rustfmt 1.11.0-stable (20ddd01716 2026-11-25)
 set tests files 459 475 lines 11661 11759 skipped 0
 set tests-with-settings files 464 582 lines 21243 22849 skipped 0
 set corpus files 9357 9361 lines 2653084 2653195 skipped 6

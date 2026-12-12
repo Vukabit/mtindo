@@ -4,10 +4,10 @@
 # whether a value is stable. `hidden` marks options rustfmt leaves out of its own
 # listings (deprecated or internal).
 
-source  local          rustfmt 1.10.0-stable (58cf8f9c35 2026-10-13), installed binary
+source  local          rustfmt 1.11.0-stable (0ef1bc3860 2026-11-09), installed binary
 source  local-nightly  rustfmt 1.11.0-nightly (2822155926 2026-10-04), installed binary
-source  stable         rustfmt 1.11.0, rust-lang/rust 0ef1bc386059596dada8fb65b50425aab2ea637a, released 2026-11-12
-source  nightly        rustfmt 1.12.0-nightly, rust-lang/rust 137d1d49458b73b7b85d2c1599d8730886d65e47, released 2026-11-23
+source  stable         rustfmt 1.11.0, rust-lang/rust 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf, released 2026-11-27
+source  nightly        rustfmt 1.12.0-nightly, rust-lang/rust cb1dc3302d6e598161c726988f4a6257fe5f2a74, released 2026-12-12
 
 option  array_width                                      in=all stable=all
 option  attr_fn_like_width                               in=all stable=all

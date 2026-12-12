@@ -4,10 +4,10 @@ generated_by: cargo xtask docs
 standard_formatter:
   stable:
     version: "1.11.0"
-    released: "2026-11-12"
+    released: "2026-11-27"
   nightly:
     version: "1.12.0-nightly"
-    released: "2026-11-23"
+    released: "2026-12-12"
 keys:
   total: 133
   mto: 30

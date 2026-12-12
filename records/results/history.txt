@@ -1193,3 +1193,9 @@ wasm-bindgen/crates/macro/pass-tests/static-attrs.rs [corpus]  a static in an ex
 wasm-bindgen/crates/macro/pass-tests/static-attrs.rs [corpus-unformatted]  a static in an extern block loses its initializer (`= "string"`): the formatter's issue 6267
 excused tests/issue-6985.rs [tests]  auto-recorded, to triage: the expected file fails the meaning check where mto's output passes
 excused tests/issue-7011.rs [tests]  auto-recorded, to triage: the expected file fails the meaning check where mto's output passes
+== 2026-12-12 f387107 records/results/compatibility.txt
+reference rustfmt 1.11.0-stable (20ddd01716 2026-11-25)
+set tests files 459 475 lines 11661 11759 skipped 0
+set tests-with-settings files 464 582 lines 21243 22849 skipped 0
+set corpus files 9357 9361 lines 2653084 2653195 skipped 6
+set corpus-unformatted files 9271 9348 lines 2774679 2776494 skipped 17

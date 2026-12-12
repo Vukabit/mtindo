@@ -2,14 +2,14 @@
 paper: "meaning"
 title: "Meaning and stability"
 status: "measured"
-generated: "2026-11-23T01:49:51.264Z"
-commit: "a684663-dirty.144f6834"
+generated: "2026-12-12T02:19:59.172Z"
+commit: "f387107-dirty.fb25c958"
 command: "cargo xtask compare"
 sources:
   - records/policy/exceptions.txt
   - records/results/compatibility.txt
 toolchain:
-  reference_formatter: "1.11.0-stable (0ef1bc3860 2026-11-09)"
+  reference_formatter: "1.11.0-stable (20ddd01716 2026-11-25)"
 corpus_fingerprint: "sha256:0d26c0baa5577082"
 seed: "FNV-1a of each file's text (scrambled set only)"
 metrics:
